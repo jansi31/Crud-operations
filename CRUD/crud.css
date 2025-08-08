@@ -1,0 +1,95 @@
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            width: 100%;
+            box-sizing: border-box;
+            
+        }
+
+        .spacer {
+            width: 25%;
+        }
+
+        .search-container {
+            width: 50%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .search-container input {
+            width: 100%;
+            max-width: 300px;
+            padding: 8px;
+            font-size: 16px;
+            border-radius: 10px;
+        }
+
+        .button-group {
+            width: 25%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .button-group button {
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 5px;
+            background-color: rgb(141, 141, 239);
+            border-color:rgb(141, 141, 239) ;
+        }
+        tr,th,td{
+            border-collapse: collapse;
+            border:solid;
+            border: none;
+            padding: 10px;
+        }
+        table{
+           border: solid;
+    border-collapse: collapse;
+    border-color:none;
+    width: 50%;
+    align-items: center;
+     margin: 0 auto;
+     margin-top:70px;
+     border: none;
+     color:white
+        }
+        th{
+            background-color: rgb(76, 76, 84);
+        }
+        .addform{
+           display: none;
+      position: fixed;
+      top: 15%;
+      left: 35%;
+      background-color: #fff;
+      border: 2px solid #3498db;
+      padding: 20px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+      border-radius: 10px;
+      z-index: 10;
+      width: 400px;
+        }
+        .addform input{
+            text-align: center;
+            padding: 10px;
+            margin:10px 35px;
+            border-radius: 7px;
+            width:80%;
+        }
+        .addform button{
+            margin:10px 170px;
+            padding: 10px;
+            border-radius: 5px;
+            width:80px;
+            background-color: rgb(25, 25, 79);
+            color:white;
+        }
+        .addx{
+            display: flex;
+            justify-content: space-between;
+        }
+         

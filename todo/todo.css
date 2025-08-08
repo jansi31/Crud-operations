@@ -1,0 +1,68 @@
+ * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background-color: rgb(89, 4, 168);
+
+      /* Flexbox to center everything */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .todo {
+      background-color: white;
+      padding: 20px;
+      width: 300px;
+      height: 350px;
+      border-radius: 15px;
+      text-align: center;
+      
+    }
+
+    .todo h3 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      border-radius: 30px;
+      padding: 10px;
+      width: 200px;
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+    }
+
+    button {
+      border-radius: 30px;
+      padding: 10px;
+      background-color: green;
+      color: white;
+     
+    }
+    #to{
+        display: flex;
+        justify-content: center;
+  gap: 10px;
+  align-items: center;
+
+    }
+    ul {
+   list-style-position: inside;  /* Bullet appears inside the content box */
+  padding-left: 0       /* Controls distance from the left border */
+}
+#taskli{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;  /* Ensures text on left, ❌ on right */
+ 
+}
+.delete-btn{
+    margin-left: 100px;
+    cursor:pointer;
+}

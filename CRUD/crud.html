@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD OPERATION</title>
+    <link rel="stylesheet" type="text/css" href="crud.css">
+   
+</head>
+<body>
+
+    <h1 style="text-align: center;">Employee Management System</h1>
+
+    <div class="topbar">
+        <!-- Left empty spacer -->
+        <div class="spacer"></div>
+
+        <!-- Centered search box -->
+        <div class="search-container">
+            <input type="text" placeholder="Search here">
+        </div>
+
+        <!-- Buttons on right -->
+        <div class="button-group">
+            <button onclick="showform()">Add+</button>
+            <button>Undo</button>
+        </div>
+    </div>
+    <!--table -->
+    <table id="emptable">
+        <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Salary</th>
+            <th>Action</th>
+        </tr>
+        </thead>
+        <tbody id="tablebody">
+
+        </tbody>
+    </table>
+     <script src="crud.js"></script>
+    <!-- form for add-->
+    <div id="addform" style="display: none;" class="addform">
+        <!-- add ,>✖-->
+            <div class="addx">
+                  <h2 style="text-align: center; margin-left: 180px;">Add</h2>
+             <h3 style="margin-top: 1px;cursor: pointer;" onclick="closeform()">✖</h3>
+            </div>
+          
+            
+       
+         
+         
+       
+        <input type="text" placeholder="enter the name" id="name"><br><br>
+        <input type="number" placeholder="enter the age" id="age"><br><br>
+        <input type="number" placeholder="enter the salary" id="salary"><br><br>
+        <button type="button" onclick="save()">Save</button>
+
+    </div>
+    
+</body>
+
+</html>

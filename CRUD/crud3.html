@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRUD OPERATION</title>
+</head>
+<body>
+
+<h1>Employee Management System</h1>
+
+<button onclick="showform()">Add+</button>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Salary</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="tablebody"></tbody>
+</table>
+
+<div id="addform" style="display: none;">
+    <input type="text" id="name" placeholder="Enter name">
+    <input type="number" id="age" placeholder="Enter age">
+    <input type="number" id="salary" placeholder="Enter salary">
+    <button type="button" onclick="save()">Save</button>
+</div>
+
+<script>
+function showform(){
+    document.getElementById("addform").style.display="block";
+}
+function closeform(){
+    document.getElementById("addform").style.display="none";
+}
+function save(){
+    let name = document.getElementById("name").value.trim();
+    let age = document.getElementById("age").value.trim();
+    let salary = document.getElementById("salary").value.trim();
+
+    if(name && age && salary){
+        let table = document.getElementById("tablebody");
+        table.innerHTML += `
+        <tr>
+            <td>${name}</td>
+            <td>${age}</td>
+            <td>${salary}</td>
+            <td>
+                <button>Edit</button>
+                <button>Delete</button>
+            </td>
+        </tr>`;
+        
+        document.getElementById("name").value = "";
+        document.getElementById("age").value = "";
+        document.getElementById("salary").value = "";
+
+        closeform();
+    } else {
+        alert("Please fill out all fields");
+    }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2 id="output">Loading...</h2>
+
+<script>
+fetch("https://jsonplaceholder.typicode.com/posts/1")
+  .then(response => response.json())
+  .then(data => {
+    document.getElementById("output").innerText = data.title;
+  })
+  .catch(err => {
+    document.getElementById("output").innerText = "Error loading data";
+  });
+</script>
+
+</body>
+</html>

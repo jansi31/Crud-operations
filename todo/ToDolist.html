@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<head>
+    <title style="text-align: center;">ToDo List</title>
+    <link rel="stylesheet" type="text/css" href="todo.css">
+</head>
+<body>
+    <div class="todo">
+    <h3>TODO LIST</h3>
+    <div id="to">
+    <input type="text" placeholder="Enter the task to be added" id="task">
+    <button onclick="add()">Add</button>
+    
+    </div>
+    <div id="taskli"><ul id="tasklist"></ul>
+    </div>
+    
+    </div>
+    <script>
+        function add(){
+            const task=document.getElementById("task");
+            const taskText = task.value.trim();
+
+            const tasklist=document.getElementById("tasklist");
+             tasklist.innerHTML += `<li>${taskText}<span class="delete-btn" onclick="deleteTask(this)">❌</span></li>`;
+             task.value = "";
+            }
+         function deleteTask(element) {
+      element.parentElement.remove();  // Remove the <li> that contains the ❌
+    }
+    </script>
+</body>

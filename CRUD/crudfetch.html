@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<head>
+    <title>CRUDUSINGFETCH</title>
+    <link rel="stylesheet" type="text/css" href="crudfetch.css">
+</head>
+<body>
+    <h1 style="text-align: center;">EMPLOYEE MANAGEMENT SYSTEM</h1>
+    <!--button,search-->
+    <div class="btns">
+        <!--space-->
+    <div class="spacer"></div>
+    <!--search-->
+    <div class="search">
+        <input type="text" placeholder="search here">
+    </div>
+    <!--add,undo button-->
+    <div class="aubt">
+    <button style="margin-left: 200px;" onclick="showform()">Add+</button>
+    <button>Undo</button>
+    <button onclick="load()">Load</button>
+    </div>
+    </div>
+     <!-- table-->
+      <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Salary</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="emptable">
+
+        </tbody>
+      </table>
+      <!--form-->
+      <div id="addform" style="display: none;" class="adform">
+        <!-- add ,>✖-->
+            <div class="addx">
+                  <h2 style="text-align: center; margin-left: 180px;">Add</h2>
+             <h3 style="margin-top: 1px;cursor: pointer;" onclick="closeform()">✖</h3>
+            </div>
+            <input type="text" placeholder="enter the name" id="name"><br><br>
+        <input type="number" placeholder="enter the age" id="age"><br><br>
+        <input type="number" placeholder="enter the salary" id="salary"><br><br>
+        <button type="button" onclick="save()">Save</button>
+
+    </div>
+   <script src="crudfetch.js"></script> 
+</body>
